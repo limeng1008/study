@@ -1,0 +1,31 @@
+# 依赖（绝不上传，BioAIForge/mathviz 共约 541MB）
+node_modules/
+.pnp
+.pnp.js
+
+# 构建产物
+.next/
+out/
+dist/
+build/
+
+# 环境变量 / 密钥
+.env
+.env*.local
+*.pem
+
+# 数据库（本地 SQLite）
+*.db
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# 日志
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 系统 / 工具
+.DS_Store
+.planning/
